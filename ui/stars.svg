@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="530" viewBox="0 0 780 530">
+  <defs>
+    <path id="glint" d="M0 -7 Q.5 -.6 5 0 Q.5 .6 0 7 Q-.5 .6 -5 0 Q-.5 -.6 0 -7"/>
+    <g id="field" stroke-linecap="round">
+      <path stroke-width="1.5" d="M18 45h0 M240 157h0 M192 264h0 M300 28h0 M354 205h0 M463 337h0 M472 156h0 M541 299h0 M722 385h0 M264 467h0 M40 376h0 M105 244h0 M632 86h0 M552 199h0 M379 497h0 M689 99h0 M699 353h0 M157 435h0 M737 187h0"/>
+      <path stroke-width="1" d="M80 10h0 M153 172h0 M108 368h0 M118 364h0 M277 208h0 M333 125h0 M403 246h0 M524 59h0 M559 297h0 M663 138h0 M49 245h0 M748 239h0 M719 452h0 M522 452h0 M600 400h0 M280 338h0 M270 75h0 M423 82h0 M383 64h0 M98 494h0 M228 19h0 M357 366h0 M42 133h0"/>
+    </g>
+  </defs>
+  <use href="#field" stroke="#bfdfff" opacity=".58"/>
+  <use href="#field" transform="translate(780 530) rotate(180)" stroke="#97c8ff" opacity=".33"/>
+  <g fill="#a6d9ff">
+    <use href="#glint" transform="translate(214 97) scale(.8)"/>
+    <use href="#glint" transform="translate(654 285) scale(.45)"/>
+    <circle cx="734" cy="72" r="1.4"/>
+    <circle cx="373" cy="425" r="1.1"/>
+    <circle cx="49" cy="335" r="1.1"/>
+  </g>
+  <g fill="#ffda98">
+    <use href="#glint" transform="translate(86 425) scale(.65)"/>
+    <circle cx="613" cy="475" r="1.25"/>
+    <circle cx="469" cy="137" r="1.05"/>
+    <circle cx="311" cy="278" r=".9"/>
+  </g>
+</svg>
